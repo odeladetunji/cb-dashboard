@@ -183,7 +183,7 @@ async function load(){
   b.textContent='Loading…'; b.className='L';
   document.getElementById('err').style.display='none';
   try{
-    const r=await fetch('/api/metrics?_='+Date.now());
+    const r=await fetch('/metrics);
     if(!r.ok) throw new Error('Server error '+r.status);
     const j=await r.json();
     if(j.error) throw new Error(j.error);
